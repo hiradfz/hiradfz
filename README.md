@@ -1,28 +1,45 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hiradfz"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=hiradfz&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=hiradfz&mode=dark&v=2026-11-11" width="100%" alt="Amir Hirad Farajzadeh | Python Developer's repositories as a metro map, one line per language" />
-</picture></a>
+<div align="center">
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
+# Amir Hirad Farajzadeh
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=hiradfz&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=hiradfz&mode=dark&v=2026-11-11" width="100%" alt="About Amir Hirad Farajzadeh | Python Developer: Python Developer focused on automation, web scraping and practical scripts. · Open to freelance projects" />
-</picture>
+**Python Developer · AI & Automation**
 
-<a href="https://github.com/hiradfz/air-quality-prediction"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=0&r=air-quality-prediction&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=0&r=air-quality-prediction&mode=dark&v=2026-11-11" width="49%" alt="air-quality-prediction: " /></picture></a> <a href="https://github.com/hiradfz/Python_Telegram_Bots"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=1&r=Python_Telegram_Bots&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=1&r=Python_Telegram_Bots&mode=dark&v=2026-11-11" width="49%" alt="Python_Telegram_Bots: a REPO for some of my telegram bots" /></picture></a>
-<a href="https://github.com/hiradfz/Body-measuring-BMI-BMR-app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=2&r=Body-measuring-BMI-BMR-app&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=2&r=Body-measuring-BMI-BMR-app&mode=dark&v=2026-11-11" width="49%" alt="Body-measuring-BMI-BMR-app: " /></picture></a> <a href="https://github.com/hiradfz/python-calendard-GUI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=3&r=python-calendard-GUI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hiradfz&i=3&r=python-calendard-GUI&mode=dark&v=2026-11-11" width="49%" alt="python-calendard-GUI: simple calendar using tkinter and python" /></picture></a>
+<img src="https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=7AA2F7" />
+<img src="https://img.shields.io/badge/Machine_Learning-1A1B27?style=flat-square&logo=scikitlearn&logoColor=BB9AF7" />
+<img src="https://img.shields.io/badge/Automation-1A1B27?style=flat-square&logo=n8n&logoColor=7AA2F7" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=hiradfz&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=hiradfz&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Python" />
-</picture>
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=hiradfz&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=hiradfz&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+---
 
-<a href="https://github.com/hiradfz">GitHub</a>
+### About
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hiradfz">GitSkins</a></sub>
+I'm a Python developer interested in building practical applications, Telegram bots, and AI-powered tools.
+
+I enjoy learning new technologies and turning ideas into useful projects.
+
+### Tech & Tools
+
+- **Python:** NumPy, Pandas, Scikit-learn, TensorFlow / Keras, OpenCV
+- **Development:** Git, GitHub, Linux
+- **Automation:** Telegram Bots, n8n
+
+### Selected Projects
+
+| Project | Description |
+| --- | --- |
+| [Python Telegram Bots](https://github.com/hiradfz/Python_Telegram_Bots) | A collection of Python Telegram bot examples and utilities. |
+| [CO2 Emission](https://github.com/hiradfz/CO2-Emission) | Notebook project exploring vehicle fuel-consumption data and CO₂ emissions. |
+| [BMI / BMR App](https://github.com/hiradfz/Body-measuring-BMI-BMR-app) | Python application for BMI and BMR calculations. |
+| [Calendar GUI](https://github.com/hiradfz/python-calendard-GUI) | A simple desktop calendar built with Python. |
+
+### Currently Exploring
+
+AI agents, LLM applications, and workflow automation.
+
+---
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hiradfz&show_icons=true&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7" height="150" alt="GitHub stats" />
+  <p><sub><i>Always learning. Always building.</i></sub></p>
+</div>
